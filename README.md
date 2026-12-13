@@ -2,10 +2,10 @@
 
 [![Release](https://img.shields.io/badge/Release-v0.2.0-brightgreen.svg)](https://github.com/rmediatech/slow-shield-dist/releases/tag/v0.2.0)
 [![Provenance](https://img.shields.io/badge/Provenance-GPG%20Signed%20(4E428019A109578B)-blueviolet.svg)](SOVEREIGN_RELEASE_KEY.asc)
-[![Platform](https://img.shields.io/badge/Platform-Linux%20(Musl%20Static%20x86__64)-blue.svg)](https://github.com/rmediatech/slow-shield-dist/releases)
+[![Platform](https://img.shields.io/badge/Platform-Linux%20(Static%20Linux%20x86__64)-blue.svg)](https://github.com/rmediatech/slow-shield-dist/releases)
 [![Zero-Cloud](https://img.shields.io/badge/Privacy-100%25%20Zero--Cloud-success.svg)](https://rmediatech.com)
 
-> **Distribution Hub:** Official Pre-Compiled Musl Static Binaries & Cryptographic Signatures  
+> **Distribution Hub:** Official Pre-Compiled Static Linux Binaries & Cryptographic Signatures  
 > **Source Custody:** Proprietary core (`rmediatech/slow-shield`) • Compiled binary freely downloadable & verifiable  
 > **What It Does:** Constant-time Argon2id timing equalization (blinds username enumeration), cross-IP account-velocity governance, and residential-proxy swarm simulation. *(Pair with [`propylea`](https://github.com/rmediatech/propylea), [`phylax`](https://github.com/rmediatech/phylax), and [`bastion-dist`](https://github.com/rmediatech/bastion-dist) for full web/TLS/L3-L7 website defense.)*
 
