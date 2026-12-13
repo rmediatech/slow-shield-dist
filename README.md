@@ -61,3 +61,10 @@ slow-shieldd daemon --listen 127.0.0.1:8089
 2. **[`propylea`](https://github.com/rmediatech/propylea)** — TLS reverse proxy & outer perimeter gateway.
 3. **[`phylax`](https://github.com/rmediatech/phylax)** — In-process Layer 7 WAF, bot tarpit & PoW defense.
 4. **`slow-shieldd`** — Cross-IP login velocity & Argon2id timing equalizer.
+
+
+---
+
+## 🛡️ License & Provenance
+
+Dual-licensed under [MIT](LICENSE-MIT) OR [Apache-2.0](LICENSE-APACHE). Copyright © 2026 RMediaTech LLC. Cryptographically sealed by RMediaTech LLC (`4E428019A109578B`).
